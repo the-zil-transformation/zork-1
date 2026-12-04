@@ -1,206 +1,237 @@
 "Zork I: The Great Underground Empire" by "Alex Proudfoot"
 
 The story headline is "A ZIL Transformation".
+The story genre is "Fantasy".
+The release number is 1.
 The story description is "This is an Inform 7 rewrite of Zork I: The Great Underground Empire."
-The story genre is "Fantasy". The story creation year is 2026.
+The story creation year is 2026.
+
+Include Version 1 of Zork Library by Alex Proudfoot.
 
 
 Part - Setting
 
 Chapter - Outside of the House
 
-Section - Map
+There is a region called Outside of the House.
 
-Outside-of-House is a region with printed name "Outside of House".
+Section - Locations
 
-West-of-House, North-of-House, South-of-House and East-of-House are rooms in Outside-of-House.
+There is a room called West of House. It is in Outside of the House. There is a room called North of House. It is in Outside of the House. There is a room called South of House. It is in Outside of the House. There is a room called Behind House. It is in Outside of the House.
 
-North-of-House is northeast of West-of-House. North from West-of-House is west from North-of-House.
-East-of-House is southeast of North-of-House. East from North-of-House is north from East-of-House.
-South-of-House is southwest of East-of-House. South from East-of-House is east from South-of-House.
-West-of-House is northwest of South-of-House. West from South-of-House is south from West-of-House.
+Section - Travel
 
-East from West-of-House is the door. It is a scenery door. Instead of going nowhere from West-of-House while going east, say "The door is boarded and you can't remove the boards."
+North from West of House is west from North of House. East from North of House is north from Behind House. South from Behind House is east from South of House. West from South of House is south from West of House.
 
-West from East-of-House is the kitchen window. It is a scenery door.
+Northeast of West of House is North of House. Southeast of North of House is Behind House. Southwest of Behind House is South of House. Northwest of South of House is West of House.
+
+Section - Entrances / Exits
+
+The front door is a scenery door with printed name "door". Understand "boarded" as the front door. It is east from West of House.
 
 Section - Backdrops
 
-The forest is a backdrop in Outside-of-House.
+The forest is a backdrop in West of House and in North of House and in South of House and in Behind House. Understand "trees", "pines" and "hemlocks" as the forest.
 
-The white house is a backdrop in Outside-of-House.
+The white house is a backdrop in West of House and in North of House and in South of House and in Behind House. Understand "beautiful" and "colonial" as the white house.
 
-The boards are a backdrop in West-of-House and in North-of-House and in South-of-House.
-Instead of taking or examining the boards, say "The boards are securely fastened."
+The board is a backdrop in West of House and in North of House and in South of House. Understand "boards" as the board.
 
-The boarded windows are a backdrop in North-of-House and in South-of-House.
-Instead of going nowhere from North-of-House when going south, say "The windows are all boarded."
-Instead of going nowhere from South-of-House when going north, say "The windows are all boarded."
-Instead of opening the boarded windows, say "The windows are boarded and can't be opened."
-Instead of attacking the boarded windows, say "You can't break the windows open."
+The boarded window is a backdrop in North of House and in South of House.
 
-Section - Locales
+Section - Fixtures
 
-West-of-House is a room with printed name "West of House"."You are standing in an open field west of a white house, with a boarded front door[if Won-Flag is true] A secret path leads southwest into the forest[end if]." The small mailbox is a fixed in place, closed, openable container in West-of-House. A leaflet is in the small mailbox. The description is "'WELCOME TO ZORK![paragraph break]ZORK is a game of adventure, danger, and low cunning. In it you will explore some of the most amazing territory ever seen by mortals. No computer should be without one!'"
+The small mailbox is a fixed in place, closed, openable container in West of House. Understand "box" as the small mailbox.
 
-North-of-House is a room with printed name "North of House". "You are facing the north side of a white house. There is no door here, and all the windows are boarded up. To the north a narrow path winds through the trees."
+Section - Items
 
-South-of-House is a room with printed name "South of House". "You are facing the south side of a white house. There is no door here, and all the windows are boarded."
-
-East-of-House is a room with printed name "Behind House". "You are behind the white house. A path leads into the forest to the east. In one corner of the house there is a small window which is [if the kitchen window is open]open[else]slightly ajar[end if]."
+A small leaflet is in the small mailbox. Understand "advertisement", "booklet" and "mail" as the small leaflet.
 
 
 Chapter - Outside of the Barrow
 
-Section - Map
+There is a region called Outside of the Barrow.
 
-Stone-Barrow is a room.
+Section - Locations
 
-A room called West-of-House is the room northeast from Stone-Barrow.
+There is a room called Outside of Barrow. It is in Outside of the Barrow.
 
-Won-Flag is initially true. Instead of going nowhere from West-of-House while Won-Flag is true and going southwest: now Stone-Barrow is southwest of West-of-House; try going southwest.
+Section - Entrances / Exits
 
-West from Stone-Barrow is a stone door. It is a scenery door.
-Instead of going nowhere from Stone-Barrow while going west, end the story saying "Bye!"
-Instead of going nowhere from Stone-Barrow while going inside, try going west.
+A room called West of House is the room northeast from Outside of Barrow.
 
-Section - Locale
+Section - Scenery
 
-Stone-Barrow is a room with printed name "Stone Barrow". "You are standing in front of a massive barrow of stone. In the east face is a huge stone door which is open. You cannot see into the dark of the tomb."
-The stone barrow is scenery in Stone-Barrow.
+The stone barrow is scenery in Outside of Barrow. Understand "massive" and "tomb" as the stone barrow.
 
-
-Chapter - The Forest
-
-Section - Map
-
-Forest-Area is a region with printed name "Forest".
-
-Forest-1, Forest-2, Impassable-Mountains, Forest-3, Forest-Path, Up-a-Tree, Grating-Clearing and Small-Clearing are rooms in Forest-Area.
-
-Forest-Path is north of North-of-House.
-Small-Clearing is east of East-of-House.
-Northwest from Forest-3 is south from South-of-House.
-A room called Forest-1 is the room west from West-of-House.
-
-Forest-Path is east of Forest-1.
-Forest-Path is west of Forest-2.
+The stone door is a scenery door. Understand "huge" as the stone door. It is west from Outside of Barrow.
 
 
-Section - Backdrops
+Chapter - In the Forest
 
-The forest is a backdrop in Forest-Area.
+There is a region called In the Forest.
 
+Section - Locations
 
-Section - Forest-1
+Forest 1, Forest 2, Impassable Mountains, Forest 3, Forest Path, Up a Tree, Clearing 1 and Clearing 2 are rooms in In the Forest.
 
-Forest-1 is a room with printed name "Forest". "This is a forest, with trees in all directions. To the east, there appears to be sunlight."
+Section - Travel 
 
-A room called Grating-Clearing is the room north from Forest-1.
-A room called Forest-3 is the room south from Forest-1.
-Instead of going nowhere from Forest-1 while going west, say "You would need a machete to go further west."
-Instead of going nowhere from Forest-1 while going up, say "There is no tree here suitable for climbing."
+A room called Clearing 1 is the room north from Forest 1.
+A room called Forest 1 is the room west from Clearing 1.
 
-[Index map with Forest-1 mapped west of West-of-House.]
+A room called Forest Path is the room east from Forest 1.
+A room called Forest 1 is the room west from Forest Path.
 
-Section - Forest-2
+A room called Forest 3 is the room south from Forest 1.
+A room called Impassable Mountains is the room east from Forest 2.
+A room called Clearing 2 is the room south from Forest 2.
+A room called Forest Path is the room west from Forest 2.
+A room called Forest 2 is the room north from Impassable Mountains.
+A room called Forest 2 is the room south from Impassable Mountains.
+A room called Forest 2 is the room west from Impassable Mountains.
+A room called Clearing 2 is the room north from Forest 3.
+A room called Forest 1 is the room west from Forest 3.
+A room called Up a Tree is the room up from Forest Path.
+A room called Clearing 1 is the room north from Forest Path.
+A room called Forest 2 is the room east from Forest Path.
+A room called Forest Path is the room down from Up a Tree.
+A room called Forest 2 is the room east from Clearing 1.
+A room called Forest Path is the room south from Clearing 1.
+A room called Forest 2 is the room north from Clearing 2.
+A room called Forest 3 is the room south from Clearing 2.
 
-Forest-2 is a room with printed name "Forest". "This is a dimly lit forest, with large trees all around."
+Section - Entrances / Exits
 
-Instead of going nowhere from Forest-2 while going north, say "The forest becomes impenetrable to the north."
-A room called Small-Clearing is the room south from Forest-2.
-A room called Impassable-Mountains is the room east from Forest-2.
-Instead of going nowhere from Forest-2 while going up, say "There is no tree here suitable for climbing."
+A room called Forest 1 is the room west from West of House. Northwest from Forest 3 is south from South of House. South of Forest Path is North of House. West of Clearing 2 is Behind House.
+[Index map with Behind House mapped west of Clearing 2.]
 
-Section - Impassable-Mountains
-
-Impassable-Mountains is a room with printed name "Forest". "The forest thins out, revealing impassable mountains."
-
-A room called Forest-2 is the room north from Impassable-Mountains.
-A room called Forest-2 is the room south from Impassable-Mountains.
-Instead of going nowhere from Impassable-Mountains while going east, say "The mountains are impassable."
-A room called Forest-2 is the room west from Impassable-Mountains.
-Instead of going nowhere from Impassable-Mountains while going up, say "The mountains are impassable."
-
-
-Section - Forest-3
-
-Forest-3 is a room with printed name "Forest". "This is a dimly lit forest, with large trees all around."
-
-A room called Small-Clearing is the room north from Forest-3.
-Instead of going nowhere from Forest-3 while going south, say "Storm-tossed trees block your way."
-Instead of going nowhere from Forest-3 while going east, say "The rank undergrowth prevents eastward movement."
-A room called Forest-1 is the room west from Forest-3.
-Instead of going nowhere from Forest-3 while going up, say "There is no tree here suitable for climbing."
-
-[Index map with Forest-3 mapped southeast of South-of-House.]
+The grating is a scenery door. Understand "grate" as the grating. It is down from Clearing 1.
 
 
-Section - Forest-Path
+Chapter - In the House
 
-Forest-Path is a room with printed name "Forest Path". "This is a path winding through a dimly lit forest. The path heads north-south here. One particularly large tree with some low branches stands at the edge of the path."
+There is a region called In the House.
 
-A room called Grating-Clearing is the room north from Forest-Path.
-A room called Up-a-Tree is the room up from Forest-Path.
+Section - Locations
 
+The Kitchen, the Attic and the Living Room are rooms in In the House.
+
+Section - Travel
+
+The Living Room is west of the Kitchen. The Attic is above the Kitchen.
+
+Section - Entrances / Exits
+
+The kitchen window is a scenery door. Understand "small" as the kitchen window. It is east from the Kitchen and west from Behind House.
+
+
+Chapter - Forward References (Temporary)
+
+A room called Canyon View is the room east from Clearing 2.
+
+
+Part - Narrative
+
+Chapter - Descriptions
+
+Section - West of House
+
+The description of West of House is "You are standing in an open field west of a white house, with a boarded front door.[if the won flag is true] A secret path leads southwest into the forest.[end if]"
+
+The description of the leaflet is "'WELCOME TO ZORK![paragraph break]ZORK is a game of adventure, danger, and low cunning. In it you will explore some of the most amazing territory ever seen by mortals. No computer should be without one!'"
+
+Section - North of House
+
+The description of North of House is "You are facing the north side of a white house. There is no door here, and all the windows are boarded up. To the north a narrow path winds through the trees."
+
+Section - South of House
+
+The description of South of House is "You are facing the south side of a white house. There is no door here, and all the windows are boarded."
+
+Section - Behind House
+
+The description of Behind House is "You are behind the white house. A path leads into the forest to the east. In one corner of the house there is a small window which is [if the kitchen window is open]open[else]slightly ajar[end if]."
+
+Section - Outside of Barrow
+
+The printed name of Outside of Barrow is "Stone Barrow".
+The description of Outside of Barrow is "You are standing in front of a massive barrow of stone. In the east face is a huge stone door which is open. You cannot see into the dark of the tomb."
+
+Section - Forest 1
+
+The printed name of Forest 1 is "Forest".
+The description of Forest 1 is "This is a forest, with trees in all directions. To the east, there appears to be sunlight."
+
+Section - Forest 2
+
+The printed name of Forest 2 is "Forest".
+The description of Forest 2 is "This is a dimly lit forest, with large trees all around."
+
+Section - Impassable Mountains
+
+The printed name of Impassable Mountains is "Forest".
+The description of Impassable Mountains is "The forest thins out, revealing impassable mountains."
+
+Section - Forest 3
+
+The printed name of Forest 3 is "Forest".
+The description of Forest 3 is "This is a dimly lit forest, with large trees all around."
+
+Section - Forest Path
+
+The description of Forest Path is "This is a path winding through a dimly lit forest. The path heads north-south here. One particularly large tree with some low branches stands at the edge of the path."
 
 Section - Up a Tree
 
-Up-a-Tree is a room with printed name "Up a Tree". "..."
-
-Instead of going nowhere from Up-a-Tree while going up, say "You cannot climb any higher."
-A room called Forest-Path is the room down from Up-a-Tree.
+The description of Up a Tree is "SEE ACTION ROUTINE..."
 
 
-Section - Grating-Clearing
+Chapter - Reactions
 
-Grating-Clearing is a room with printed name "Clearing". "..."
+Section - West of House
 
-Instead of going nowhere from Grating-Clearing while going north, say "The forest becomes impenetrable to the north."
-A room called Forest-Path is the room south from Grating-Clearing.
-A room called Forest-2 is the room east from Grating-Clearing.
-A room called Forest-1 is the room west from Grating-Clearing.
+Instead of going nowhere from West of House while going east, say "The door is boarded and you can't remove the boards."
+Instead of opening the front door, say "The door cannot be opened."
+Instead of burning the front door, say "You cannot burn this door."
+Instead of attacking the front door, say "You can't seem to damage the door."
+[?] Instead of examining the front door, say "It won't open."
+Instead of taking or examining the board, say "The boards are securely fastened."
 
+Section - North of House
 
-Section - Small-Clearing
+Instead of going nowhere from North of House when going south, say "The windows are all boarded."
 
-Small-Clearing is a room with printed name "Clearing". "You are in a small clearing in a well marked forest path that extends to the east and west."
+Section - South of House
 
-A room called Forest-2 is the room north from Small-Clearing.
-A room called Forest-3 is the room south from Small-Clearing.
-A room called Canyon-View is the room east from Small-Clearing.
-Instead of going nowhere from Small-Clearing while going up, say "There is no tree here suitable for climbing."
+Instead of going nowhere from South of House when going north, say "The windows are all boarded."
 
-[Index map with Small-Clearing mapped east of East-of-House.]
+Section - Behind House
 
+Instead of opening the boarded window, say "The windows are boarded and can't be opened."
+Instead of attacking the boarded window, say "You can't break the windows open."
 
-Chapter - Inside of the House
+Section - Outside of Barrow
 
-Section - Map
+Instead of going nowhere from Outside of Barrow while going inside, try going west.
+Instead of going nowhere from Outside of Barrow while going west, end the story saying "Bye!"
 
-Inside-of-House is a region. The printed name is "Inside House".
+Section - Forest 1
 
-
-Kitchen-Room, Attic-Room, and Living-Room are rooms in Inside-of-House.
-
-East of Kitchen-Room is the kitchen window.
-
-West of Kitchen-Room is Living-Room. Above Kitchen-Room is Attic-Room.
-
-
-Section - The-Kitchen
-
-Kitchen-Room is a room with printed name "Kitchen".
-
-Section - The-Attic
-
-Attic-Room is a room with printed name "Attic".
+Instead of going nowhere from Forest 1 while going west, say "You would need a machete to go further west."
+Instead of going nowhere from Forest 1 while going up, say "There is no tree here suitable for climbing."
 
 
-Section - Living-Room
+Part - Puzzles
 
-Living-Room is a room with printed name "Living Room".
+Chapter - Winning the Game
 
-[Index map with Living-Room mapped east of West-of-House.]
-[Index map with Living-Room mapped west of Kitchen-Room.]
+The won flag is initially false.
+
+
+Chapter - Finishing the Game
+
+Instead of going nowhere from West of House while the won flag is true and going southwest:
+	now Outside of Barrow is southwest of West of House;
+	try going southwest;
 
