@@ -108,6 +108,10 @@ A room called Forest 1 is the room west from West of House. Northwest from Fores
 
 The grating is a scenery door. Understand "grate" as the grating. It is down from Clearing 1.
 
+Section - Forward References (Temporary)
+
+A room called Canyon View is the room east from Clearing 2.
+
 
 Chapter - In the House
 
@@ -126,9 +130,88 @@ Section - Entrances / Exits
 The kitchen window is a scenery door. Understand "small" as the kitchen window. It is east from the Kitchen and west from Behind House.
 
 
-Chapter - Forward References (Temporary)
+Chapter - Cellar and Vicinity
 
-A room called Canyon View is the room east from Clearing 2.
+Section - Locations
+
+Cellar, Troll Room, East of Chasm, Gallery and Studio are rooms.
+
+
+Chapter - Maze
+
+Section - Locations
+
+Maze 1, Maze 2, Maze 3, Maze 4, Dead End 1, Maze 5, Dead End 2, Maze 6, Maze 7, Maze 8, Dead End 3, Maze 9, Maze 10, Maze 11, Grating Room, Maze 12, Dead End 4, Maze 13, Maze 14, Maze 15 are rooms.
+
+
+Chapter - Cyclops and Hideaway
+
+Section - Locations
+
+Cyclops Room, Strange Passage, Treasure Room are rooms.
+
+
+Chapter - Reservoir Area
+
+Section - Locations
+
+Reservoir South, Reservoir, Reservoir North, Stream View and Stream are rooms.
+
+
+Chapter - Mirror Rooms and Vicinity
+
+Section - Locations
+
+Mirror Room 1, Mirror Room 2, Small Cave, Tiny Cave, Cold Passage, Narrow Passage, Winding Passage, Twisting Passage and Atlantis Room are rooms.
+
+
+Chapter - Round Room and Vicinity
+
+Section - Locations
+
+East-West Passage, Round Room, Deep Canyon, Damp Cave, Loud Room, North-South Passage and Chasm Room are rooms.
+
+
+Chapter - Hades et al
+
+Section - Locations
+
+Entrance to Hades and Land of the Dead are rooms.
+
+
+Chapter - Dome, Temple, Egypt
+
+Section - Locations
+
+Engravings Cave, Egyptian Room, Dome Room, Torch Room, Temple and Altar are rooms.
+
+
+Chapter - Flood Control Dam #3
+
+Section - Locations
+
+Dam, Dam Lobby and Maintenance Room are rooms.
+
+
+Chapter - River Area
+
+Section - Locations
+
+Dam Base, River 1, River 2, River 3, White Cliffs North, White Cliffs South, River 4, River 5, Shore, Sandy Beach, Sandy Cave, Aragain Falls, On the Rainbow, End of Rainbow, Canyon Bottom, Rocky Ledge and Canyon View are rooms.
+
+
+Chapter - Coal Mine Area
+
+Section - Locations
+
+Mine Entrance, Squeaky Room, Bat Room, Shaft Room, Smelly Room, Gas Room, Ladder Top, Ladder Bottom, Dead End 5, Timber Room, Drafty Room and Machine Room are rooms.
+
+
+Chapter - Coal Mine
+
+Section - Locations
+
+Mine 1, Mine 2, Mine 3, Mine 4 and Slide Room are rooms.
 
 
 Part - Narrative
