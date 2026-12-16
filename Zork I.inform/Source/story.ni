@@ -17,35 +17,110 @@ West-of-House, Stone-Barrow, North-of-House, South-of-House and East-of-House, F
 
 Section - Travel
 
+[ Exits from West-of-House ]
+A room called North-of-House is the room north from West-of-House.
+A room called South-of-House is the room south from West-of-House.
+A room called North-of-House is the room northeast from West-of-House.
+A room called South-of-House is the room southeast from West-of-House.
+A room called Forest-1 is the room west from West-of-House.
+[ (EAST "The door is boarded and you can't remove the boards.") ]
+[ (SW TO STONE-BARROW IF WON-FLAG) ]
+[ (IN TO STONE-BARROW IF WON-FLAG) ]
+
+[ Stone-Barrow ]
 A room called West-of-House is the room northeast from Stone-Barrow.
 
-North from West-of-House is west from North-of-House. East from North-of-House is north from East-of-House. South from East-of-House is east from South-of-House. West from South-of-House is south from West-of-House.
+[ North-of-House ]
+A room called West-of-House is the room southwest from North-of-House.
+A room called East-of-House is the room southeast from North-of-House.
+A room called East-of-House is the room west from North-of-House.
+A room called East-of-House is the room east from North-of-House.
+A room called Path is the room north from North-of-House.
+[ (SOUTH "The windows are all boarded.") ]
 
-Northeast of West-of-House is North-of-House. Southeast of North-of-House is East-of-House. Southwest of East-of-House is South-of-House. Northwest of South-of-House is West-of-House.
+[ South-of-House ]
+A room called West-of-House is the room west from South-of-House.
+A room called East-of-House is the room east from South-of-House.
+A room called East-of-House is the room northeast from South-of-House.
+A room called West-of-House is the room northwest from South-of-House.
+A room called Forest-3 is the room south from South-of-House.
+[ (NORTH "The windows are all boarded.") ]
 
-A room called Forest-1 is the room west from West-of-House.
+[ East-of-House ]
+A room called North-of-House is the room north from East-of-House.
+A room called South-of-House is the room south from East-of-House.
+A room called South-of-House is the room southwest from East-of-House.
+A room called North-of-House is the room northwest from East-of-House.
+A room called Clearing is the room east from East-of-House.
+[ (WEST TO KITCHEN IF KITCHEN-WINDOW IS OPEN) ]
+[ (IN TO KITCHEN IF KITCHEN-WINDOW IS OPEN) ]
 
-Northwest from Forest-3 is south from South-of-House.
-South of Path is North-of-House.
-West of Clearing is East-of-House.
-[Index map with East-of-House mapped west of Clearing.]
-
+[ Forest-1 ]
+[ (UP "There is no tree here suitable for climbing.") ]
 A room called Grating-Clearing is the room north from Forest-1.
-A room called Forest-1 is the room west from Grating-Clearing.
-
 A room called Path is the room east from Forest-1.
+A room called Forest-3 is the room south from Forest-1.
+[ (WEST "You would need a machete to go further west.") ]
+
+[ Forest-2 ]
+[ (UP "There is no tree here suitable for climbing.") ]
+[ (NORTH "The forest becomes impenetrable to the north.") ]
+A room called Mountains is the room east from Forest-2.
+A room called Clearing is the room south from Forest-2.
+A room called Path is the room west from Forest-2.
+
+[ Mountains ]
+[ (UP "The mountains are impassable.") ]
+A room called Forest-2 is the room north from Mountains.
+[ (EAST "The mountains are impassable.") ]
+A room called Forest-2 is the room south from Mountains.
+A room called Forest-2 is the room west from Mountains.
+
+[ Forest-3 ]
+[ (UP "There is no tree here suitable for climbing.") ]
+A room called Clearing is the room north from Forest-3.
+[ (EAST "The rank undergrowth prevents eastward movement.") ]
+[ (SOUTH "Storm-tossed trees block your way.") ]
+A room called Forest-1 is the room west from Forest-3.
+A room called South-of-House is the room northwest from Forest-3.
+
+[ Path ]
+A room called Up-a-Tree is the room up from Path.
+A room called Grating-Clearing is the room north from Path.
+A room called Forest-2 is the room east from Path.
+A room called North-of-House is the room south from Path.
 A room called Forest-1 is the room west from Path.
 
-A room called Forest-3 is the room south from Forest-1.
-A room called Forest-1 is the room west from Forest-3.
+[ Up-a-Tree ]
+A room called Path is the room down from Up-a-Tree.
+[ (UP "You cannot climb any higher.") ]
+
+[ Grating-Clearing ]
+[ (NORTH "The forest becomes impenetrable to the north.") ]
+A room called Forest-2 is the room east from Grating-Clearing.
+A room called Forest-1 is the room west from Grating-Clearing.
+A room called Path is the room south from Grating-Clearing.
+[ (DOWN PER GRATING-EXIT) ]
+
+[ Clearing ]
+[ (UP "There is no tree here suitable for climbing.") ]
+A room called Canyon-View is the room east from Clearing.
+A room called Forest-2 is the room north from Clearing.
+A room called Forest-3 is the room south from Clearing.
+A room called East-of-House is the room west from Clearing.
 
 Section - Entrances / Exits
 
-The front door is a scenery door with printed name "door". Understand "boarded" as the front door. It is east from West-of-House.
+The front door is a scenery door. It is east from West-of-House.
+Understand "boarded" as the front door.
+The printed name is "door".
 
-The stone door is a scenery door. Understand "huge" as the stone door. It is west from Stone-Barrow.
+The stone door is a scenery door. It is west from Stone-Barrow.
+Understand "huge" as the stone door.
 
-The grating is a scenery door. Understand "grate" as the grating. It is down from Grating-Clearing.
+The grating is a scenery door.
+It is down from Grating-Clearing.
+Understand "grate" as the grating.
 
 Section - Backdrops
 
@@ -69,31 +144,6 @@ Section - Items
 
 A small leaflet is in the small mailbox. Understand "advertisement", "booklet" and "mail" as the small leaflet.
 
-Section - Forward References (Temporary)
-
-A room called Canyon-View is the room east from Clearing.
-
-
-Chapter - In the Forest (Temporary)
-
-Section - Travel 
-
-A room called Mountains is the room east from Forest-2.
-A room called Clearing is the room south from Forest-2.
-A room called Path is the room west from Forest-2.
-A room called Forest-2 is the room north from Mountains.
-A room called Forest-2 is the room south from Mountains.
-A room called Forest-2 is the room west from Mountains.
-A room called Clearing is the room north from Forest-3.
-A room called Up-a-Tree is the room up from Path.
-A room called Grating-Clearing is the room north from Path.
-A room called Forest-2 is the room east from Path.
-A room called Path is the room down from Up-a-Tree.
-A room called Forest-2 is the room east from Grating-Clearing.
-A room called Path is the room south from Grating-Clearing.
-A room called Forest-2 is the room north from Clearing.
-A room called Forest-3 is the room south from Clearing.
-
 
 Chapter - House
 
@@ -103,11 +153,29 @@ Kitchen, Attic and Living-Room are rooms.
 
 Section - Travel
 
-Living-Room is west of Kitchen. Attic is above Kitchen.
+[ Kitchen ]
+[ (EAST TO EAST-OF-HOUSE IF KITCHEN-WINDOW IS OPEN) ]
+A room called Living-Room is the room west from Kitchen.
+[ (OUT TO EAST-OF-HOUSE IF KITCHEN-WINDOW IS OPEN) ]
+A room called Attic is the room up from Kitchen.
+[ (DOWN TO STUDIO IF FALSE-FLAG ELSE "Only Santa Claus climbs down chimneys.") ]
+
+[ Attic ]
+A room called Kitchen is the room down from Attic.
+
+[ Living-Room ]
+A room called Kitchen is the room east from Living-Room.
+[ (WEST TO STRANGE-PASSAGE IF MAGIC-FLAG ELSE "The door is nailed shut.") ]
+[ (DOWN PER TRAP-DOOR-EXIT) ]
 
 Section - Entrances / Exits
 
-The kitchen window is a scenery door. Understand "small" as the kitchen window. It is east from the Kitchen and west from East-of-House.
+The kitchen window is a scenery door. It is east from the Kitchen and west from East-of-House.
+Understand "small" as the kitchen window.
+Instead of going nowhere from East-of-House while going inside, try going west.
+
+The wooden door is a scenery door. It is west from Living-Room.
+Understand "gothic", "strange", "west", "lettering" and "writing" as the wooden door.
 
 
 Chapter - Cellar and Vicinity
@@ -116,12 +184,96 @@ Section - Locations
 
 Cellar, Troll-Room, East-of-Chasm, Gallery and Studio are rooms.
 
+Section - Travel
+
+[ Cellar ]
+A room called Troll-Room is the room north from Cellar.
+A room called East-of-Chasm is the room south from Cellar.
+[ (UP TO LIVING-ROOM IF TRAP-DOOR IS OPEN) ]
+[ (WEST "You try to ascend the ramp, but it is impossible, and you slide back down.") ]
+
+[ Troll-Room ]
+A room called Cellar is the room south from Troll-Room.
+[ (EAST TO EW-PASSAGE IF TROLL-FLAG ELSE "The troll fends you off with a menacing gesture.") ]
+A room called Ew-Passage is the room east from Troll-Room. [ blocked by troll ]
+[ (WEST TO MAZE-1 IF TROLL-FLAG ELSE "The troll fends you off with a menacing gesture.") ]
+A room called Maze-1 is the room west from Troll-Room. [ blocked by troll ]
+
+[ East-of-Chasm ]
+A room called Cellar is the room north from East-of-Chasm.
+A room called Gallery is the room east from East-of-Chasm.
+[ (DOWN "The chasm probably leads straight to the infernal regions.") ]
+
+[ Gallery ]
+A room called East-of-Chasm is the room west from Gallery.
+A room called Studio is the room north from Gallery.
+
+[ Studio ]
+A room called Gallery is the room south from Studio.
+[ (UP PER UP-CHIMNEY-FUNCTION) ]
+
+Section - Entrances / Exits
+
+The trap door is a scenery door. It is up from Cellar and down from Living-Room.
+Understand "dusty", "trapdoor", "trap-door" and "cover" as the trap door.
+
+The chimney is a scenery door. It is up from Studio and down from Kitchen.
+Understand "dark" and "narrow" as the chimney.
+
 
 Chapter - Maze
 
 Section - Locations
 
-Maze-1, Maze-2, Maze-3, Maze-4, Dead-End-1, Maze-5, Dead-End-2, Maze-6, Maze-7, Maze-8, Dead-End-3, Maze-9, Maze-10, Maze-11, Grating-Room, Maze-12, Dead-End-4, Maze-13, Maze-14, Maze-15 are rooms.
+Maze-1, Maze-2, Maze-3, Maze-4, Dead-End-1, Maze-5, Dead-End-2, Maze-6, Maze-7, Maze-8, Dead-End-3, Maze-9, Maze-10, Maze-11, Grating-Room, Maze-12, Dead-End-4, Maze-13, Maze-14 and Maze-15 are rooms.
+
+Section - Travel
+
+[ Maze-1 ]
+A room called Troll-Room is the room east from Maze-1.
+A room called Maze-1 is the room north from Maze-1.
+A room called Maze-2 is the room south from Maze-1.
+A room called Maze-4 is the room west from Maze-1.
+
+[ Maze-2 ]
+A room called Maze-1 is the room south from Maze-2.
+[ (DOWN PER MAZE-DIODES) ;"to MAZE-4" ]
+
+[ Maze-3 ]
+
+[ Maze-4 ]
+
+[ Dead-End-1 ]
+
+[ Maze-5 ]
+
+[ Dead-End-2 ]
+
+[ Maze-6 ]
+
+[ Maze-7 ]
+
+[ Maze-8 ]
+
+[ Dead-End-3 ]
+
+[ Maze-9 ]
+
+[ Maze-10 ]
+
+[ Maze-11 ]
+
+[ Grating-Room ]
+
+[ Maze-12 ]
+
+[ Dead-End-4 ]
+
+[ Maze-13 ]
+
+[ Maze-14 ]
+
+[ Maze-15]
 
 
 Chapter - Cyclops and Hideaway
@@ -130,12 +282,31 @@ Section - Locations
 
 Cyclops-Room, Strange-Passage and Treasure-Room are rooms.
 
+Section - Travel
+
+[ Cyclops-Room ]
+[ Strange-Passage ]
+[ Treasure-Room ]
+
 
 Chapter - Reservoir Area
 
 Section - Locations
 
 Reservoir-South, Reservoir, Reservoir-North, Stream-View and In-Stream are rooms.
+
+Section - Travel
+
+[ Reservoir-South ]
+
+[ Reservoir ]
+
+[ Reservoir-North ]
+
+[ Stream-View ]
+
+[ In-Stream ]
+
 
 
 Chapter - Mirror Rooms and Vicinity
@@ -144,6 +315,26 @@ Section - Locations
 
 Mirror-Room-1, Mirror-Room-2, Small-Cave, Tiny-Cave, Cold-Passage, Narrow-Passage, Winding-Passage, Twisting-Passage and Atlantis-Room are rooms.
 
+Section - Travel
+
+[ Mirror-Room-1 ]
+
+[ Mirror-Room-2 ]
+
+[ Small-Cave ]
+
+[ Tiny-Cave ]
+
+[ Cold-Passage ]
+
+[ Narrow-Passage ]
+
+[ Winding-Passage ]
+
+[ Twisting-Passage ]
+
+[ Atlantis-Room ]
+
 
 Chapter - Round Room and Vicinity
 
@@ -151,12 +342,32 @@ Section - Locations
 
 EW-Passage, Round-Room, Deep-Canyon, Damp-Cave, Loud-Room, NS-Passage and Chasm-Room are rooms.
 
+Section - Travel
+
+[ EW-Passage ]
+
+[ Round-Room ]
+
+[ Deep-Canyon ]
+
+[ Damp-Cave, Loud-Room ]
+
+[ NS-Passage ]
+
+[ Chasm-Room ]
+
 
 Chapter - Hades et al
 
 Section - Locations
 
 Entrance-to-Hades and Land-of-Living-Dead are rooms.
+
+Section - Travel
+
+[ Entrance-to-Hades ]
+
+[ Land-of-Living-Dead ]
 
 
 Chapter - Dome, Temple, Egypt
@@ -313,4 +524,9 @@ Instead of going nowhere from West-of-House while going southwest:
 	if the game is won:
 		now Stone-Barrow is southwest of West-of-House;
 		try going southwest;
+
+Instead of going nowhere from West-of-House while going inside:
+	if the game is won:
+		now Stone-Barrow is inside from West-of-House;
+		try going inside;
 
